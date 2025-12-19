@@ -1,0 +1,9 @@
+numpy
+opencv-python
+Pillow
+pandas
+pyntcloud
+plotly
+matplotlib
+scikit-image
+open3d
